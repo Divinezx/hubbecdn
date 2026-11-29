@@ -699,6 +699,7 @@
     { "id": "941", "lib": "riding77_sem_sela_z2", "type": "fx", "revision": 20261129 },
     { "id": "942", "lib": "riding77_sem_sela_z2_5", "type": "fx", "revision": 20261129 },
     { "id": "943", "lib": "riding77_sem_sela_z3", "type": "fx", "revision": 20261129 },
-    { "id": "944", "lib": "riding77_sem_sela_z3_5", "type": "fx", "revision": 20261129 }
+    { "id": "944", "lib": "riding77_sem_sela_z3_5", "type": "fx", "revision": 20261129 },
+    { "id": "945", "lib": "riding77_sem_sela_z4", "type": "fx", "revision": 20261129 }
   ]
 }

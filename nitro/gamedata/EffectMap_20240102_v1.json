@@ -708,6 +708,7 @@
     { "id": "950", "lib": "stark_lanca_950", "type": "fx", "revision": 20261201 },
     { "id": "951", "lib": "stark_gladio_951", "type": "fx", "revision": 20261202 },
     { "id": "952", "lib": "stark_lanca_952", "type": "fx", "revision": 20261202 },
-    { "id": "953", "lib": "stark_lanca_953", "type": "fx", "revision": 20261202 }
+    { "id": "953", "lib": "stark_lanca_953", "type": "fx", "revision": 20261202 },
+    { "id": "954", "lib": "stark_gladio_954", "type": "fx", "revision": 20261202 }
   ]
 }

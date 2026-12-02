@@ -703,6 +703,7 @@
     { "id": "945", "lib": "riding77_sem_sela_z4", "type": "fx", "revision": 20261129 },
     { "id": "946", "lib": "riding77_sem_sela_z4_5", "type": "fx", "revision": 20261129 },
     { "id": "947", "lib": "riding77_sem_sela_z5", "type": "fx", "revision": 20261129 },
-    { "id": "948", "lib": "riding77_sem_sela_z5_5", "type": "fx", "revision": 20261129 }
+    { "id": "948", "lib": "riding77_sem_sela_z5_5", "type": "fx", "revision": 20261129 },
+    { "id": "949", "lib": "stark_gladio_949", "type": "fx", "revision": 20261201 }
   ]
 }

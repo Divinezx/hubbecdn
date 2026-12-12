@@ -725,6 +725,7 @@
     { "id": "967", "lib": "voo_flutuante_altura_3_967", "type": "fx", "revision": 20261211 },
     { "id": "968", "lib": "voo_flutuante_altura_4_968", "type": "fx", "revision": 20261211 },
     { "id": "969", "lib": "voo_totem_altura_1_969", "type": "fx", "revision": 20261211 },
-    { "id": "970", "lib": "voo_totem_altura_2_970", "type": "fx", "revision": 20261211 }
+    { "id": "970", "lib": "voo_totem_altura_2_970", "type": "fx", "revision": 20261211 },
+    { "id": "971", "lib": "voo_totem_altura_3_971", "type": "fx", "revision": 20261211 }
   ]
 }

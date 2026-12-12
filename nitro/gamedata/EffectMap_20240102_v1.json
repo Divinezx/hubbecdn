@@ -722,6 +722,7 @@
     { "id": "964", "lib": "voo_flutuante_altura_4", "type": "fx", "revision": 20261211 },
     { "id": "965", "lib": "voo_flutuante_altura_1_965", "type": "fx", "revision": 20261211 },
     { "id": "966", "lib": "voo_flutuante_altura_2_966", "type": "fx", "revision": 20261211 },
-    { "id": "967", "lib": "voo_flutuante_altura_3_967", "type": "fx", "revision": 20261211 }
+    { "id": "967", "lib": "voo_flutuante_altura_3_967", "type": "fx", "revision": 20261211 },
+    { "id": "968", "lib": "voo_flutuante_altura_4_968", "type": "fx", "revision": 20261211 }
   ]
 }

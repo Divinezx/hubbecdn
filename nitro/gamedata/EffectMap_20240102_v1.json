@@ -739,6 +739,7 @@
     { "id": "981", "lib": "bento_magic_lumos", "type": "fx", "revision": 20261219 },
     { "id": "982", "lib": "bento_magic_glacius", "type": "fx", "revision": 20261219 },
     { "id": "983", "lib": "bento_magic_expelliarmus", "type": "fx", "revision": 20261219 },
-    { "id": "984", "lib": "bento_magic_expecto_turtle", "type": "fx", "revision": 20261219 }
+    { "id": "984", "lib": "bento_magic_expecto_turtle", "type": "fx", "revision": 20261219 },
+    { "id": "985", "lib": "bento_magic_expecto_spider", "type": "fx", "revision": 20261219 }
   ]
 }

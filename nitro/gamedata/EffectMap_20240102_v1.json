@@ -736,6 +736,7 @@
     { "id": "978", "lib": "bento_magic_sectusempra", "type": "fx", "revision": 20261219 },
     { "id": "979", "lib": "bento_magic_reducto", "type": "fx", "revision": 20261219 },
     { "id": "980", "lib": "bento_magic_penseira", "type": "fx", "revision": 20261219 },
-    { "id": "981", "lib": "bento_magic_lumos", "type": "fx", "revision": 20261219 }
+    { "id": "981", "lib": "bento_magic_lumos", "type": "fx", "revision": 20261219 },
+    { "id": "982", "lib": "bento_magic_glacius", "type": "fx", "revision": 20261219 }
   ]
 }

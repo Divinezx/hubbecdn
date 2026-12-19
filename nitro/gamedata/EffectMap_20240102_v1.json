@@ -748,6 +748,7 @@
     { "id": "990", "lib": "bento_magic_expecto_dog", "type": "fx", "revision": 20261219 },
     { "id": "991", "lib": "bento_magic_expecto_croco", "type": "fx", "revision": 20261219 },
     { "id": "992", "lib": "bento_magic_expecto_bunny", "type": "fx", "revision": 20261219 },
-    { "id": "993", "lib": "bento_magic_expecto_bear", "type": "fx", "revision": 20261219 }
+    { "id": "993", "lib": "bento_magic_expecto_bear", "type": "fx", "revision": 20261219 },
+    { "id": "994", "lib": "bento_magic_estupefaca", "type": "fx", "revision": 20261219 }
   ]
 }

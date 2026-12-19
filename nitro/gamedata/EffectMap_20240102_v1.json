@@ -732,6 +732,7 @@
     { "id": "974", "lib": "voo_pose_fixa_altura_2_974", "type": "fx", "revision": 20261212 },
     { "id": "975", "lib": "voo_pose_fixa_altura_3_975", "type": "fx", "revision": 20261212 },
     { "id": "976", "lib": "voo_pose_fixa_altura_4_976", "type": "fx", "revision": 20261212 },
-    { "id": "977", "lib": "voo_pose_fixa_altura_5_977", "type": "fx", "revision": 20261212 }
+    { "id": "977", "lib": "voo_pose_fixa_altura_5_977", "type": "fx", "revision": 20261212 },
+    { "id": "978", "lib": "bento_magic_sectusempra", "type": "fx", "revision": 20261219 }
   ]
 }

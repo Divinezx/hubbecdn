@@ -751,6 +751,7 @@
     { "id": "993", "lib": "bento_magic_expecto_bear", "type": "fx", "revision": 20261219 },
     { "id": "994", "lib": "bento_magic_estupefaca", "type": "fx", "revision": 20261219 },
     { "id": "995", "lib": "bento_magic_crucio", "type": "fx", "revision": 20261219 },
-    { "id": "996", "lib": "bento_magic_avada", "type": "fx", "revision": 20261219 }
+    { "id": "996", "lib": "bento_magic_avada", "type": "fx", "revision": 20261219 },
+    { "id": "997", "lib": "ChamaViva", "type": "fx", "revision": 20261225 }
   ]
 }
